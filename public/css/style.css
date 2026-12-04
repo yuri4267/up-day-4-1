@@ -1,0 +1,57 @@
+@font-face {
+    font-family: Inter;
+    src: url('../fonts/Inter.ttf') format('truetype');
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --bs-body-font-family: Inter, Arial, sans-serif;
+    --bs-body-bg: #ced4da;
+    --bs-body-font-size: 16px;
+    --bs-primary: #007bff;
+    --bs-primary-rgb: 0, 123, 255;
+    --bs-link-color: #0d47a1;
+    --bs-link-color-rgb: 13, 71, 161;
+}
+
+.site-nav {
+    background-color: #0d47a1;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+small, .small, .form-text {
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.card, .form-control, .form-select {
+    background-color: #fff;
+}
+
+.table {
+    --bs-table-bg: #dee2e6;
+}
+
+.btn-primary {
+    --bs-btn-bg: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #0d47a1;
+    --bs-btn-hover-border-color: #0d47a1;
+    --bs-btn-active-bg: #0d47a1;
+    --bs-btn-active-border-color: #0d47a1;
+}
