@@ -1,7 +1,9 @@
 <?php
 
+use App\Http\Controllers\AdminController;
 use App\Http\Controllers\ApplicationController;
 use App\Http\Controllers\AuthController;
+use App\Http\Middleware\AdminMiddleware;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -23,5 +25,10 @@ Route::middleware('auth')->group(function () {
 
     Route::post('/applications', [ApplicationController::class, 'store'])->name('applications.store');
     Route::post('/applications/{application}/review', [ApplicationController::class, 'review'])->name('applications.review');
+
+    Route::middleware(AdminMiddleware::class)->prefix('admin')->group(function () {
+        Route::get('/', [AdminController::class, 'index'])->name('admin.index');
+        Route::patch('/applications/{application}', [AdminController::class, 'update'])->name('admin.update');
+    });
 });
 
